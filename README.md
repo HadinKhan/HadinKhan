@@ -1,47 +1,74 @@
-Muhammad Hadin Khan
-Software Engineer | Junior DevOps Engineer
+# Hi, I'm Muhammad Hadin Khan 👋
 
-I am a Software Engineering graduate currently working as a Junior DevOps Engineer. My interests include Linux system administration, automation, cloud technologies, Artificial Intelligence and Machine Learning.
+### Software Engineer | Junior DevOps Engineer
 
-I am developing my skills through practical projects, technical experiments and hands-on learning.
+I'm a Software Engineering graduate currently working as a **Junior DevOps Engineer**, building practical experience in Linux administration, automation, containerization, and deployment workflows.
 
-Areas of Interest
-- DevOps and Linux Administration
-- Python and Machine Learning
-- Docker and CI/CD
-- Robotics and Autonomous Systems
-- AI-powered applications
-Technical Skills
-- Languages: Python, C++, JavaScript, TypeScript
-- DevOps: Linux, Git, Docker, CI/CD fundamentals
-- AI/ML: NumPy, Pandas, Scikit-learn, Model Training
-- Development: React, Node.js, PostgreSQL
-Projects
-- BuildHive — Construction marketplace platform
-- DevOps Labs — Linux administration and automation
-- AI/ML Experiments — Machine learning and model evaluation
-Currently Learning
-- Advanced Linux and DevOps
-- AI and Machine Learning
+I'm also exploring **Artificial Intelligence, Machine Learning, and Robotics**, with a focus on learning through hands-on projects and practical experiments.
+
+---
+
+### 🚀 Areas of Interest
+
+- ⚙️ DevOps, Linux Administration & Automation
+- 🤖 Artificial Intelligence & Machine Learning
+- 🐳 Docker, CI/CD & Deployment
+- 🦾 Robotics & Autonomous Systems
+- ☁️ Cloud Technologies
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+
+
+
+\
+
+
+**DevOps & Systems**
+
+
+\
+
+
+**AI & Machine Learning**
+
+
+\
+
+
+**Development**
+
+
+\
+
+
+---
+
+### 📂 Featured Work
+
+| Project               | Description                                                               |
+| --------------------- | ------------------------------------------------------------------------- |
+| **BuildHive**         | AI-powered construction marketplace with dashboards and backend services. |
+| **DevOps Labs**       | Practical Linux administration, Docker, and automation experiments.       |
+| **AI/ML Experiments** | Machine learning projects, model training, and evaluation.                |
+
+---
+
+### 📚 Currently Learning
+
+- Advanced Linux Administration and DevOps practices
+- Machine Learning and Model Training
 - Robotics and ROS 2
-Connect
-- LinkedIn: [Your LinkedIn URL]
-- Portfolio: Coming soon
+- Automation and Cloud Technologies
 
+---
 
+### 🤝 Let's Connect
 
-<!--
-## Hi there 👋
-**HadinKhan/HadinKhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **LinkedIn:** [Add your LinkedIn profile](YOUR_LINKEDIN_URL)
+- **Portfolio:** Coming Soon
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<sub>Always learning, building, and improving through practical experience.\</sub>
