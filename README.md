@@ -51,8 +51,8 @@ I'm also exploring **Artificial Intelligence, Machine Learning, and Robotics**, 
 | Project               | Description                                                               |
 | --------------------- | ------------------------------------------------------------------------- |
 | **BuildHive**         | AI-powered construction marketplace with dashboards and backend services. |
-| **DevOps Labs**       | Practical Linux administration, Docker, and automation experiments.       |
-| **AI/ML Experiments** | Machine learning projects, model training, and evaluation.                |
+<!--| **DevOps Labs**       | Practical Linux administration, Docker, and automation experiments.       |
+| **AI/ML Experiments** | Machine learning projects, model training, and evaluation.                |-->
 
 ---
 
