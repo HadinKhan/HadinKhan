@@ -19,31 +19,32 @@ I'm also exploring **Artificial Intelligence, Machine Learning, and Robotics**, 
 ### 🛠️ Technical Skills
 
 **Programming Languages**
-
-
-
-\
-
+- Python
+- C++
+- Java
+- JavaScript
+- TypeScript
 
 **DevOps & Systems**
-
-
-\
-
+- Linux (Ubuntu, Rocky Linux)
+- Git & GitHub
+- Docker
+- Bash Scripting
+- CI/CD Fundamentals
 
 **AI & Machine Learning**
+- NumPy
+- Pandas
+- Scikit-learn
+- Model Training & Evaluation
+- Python for Machine Learning
 
-
-\
-
-
-**Development**
-
-
-\
-
-
----
+**Web Development & Databases**
+- HTML5 & CSS3
+- React.js
+- Node.js & Express.js
+- PostgreSQL
+- Supabase
 
 ### 📂 Featured Work
 
